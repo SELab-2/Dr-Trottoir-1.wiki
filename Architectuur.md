@@ -1,3 +1,4 @@
+---DISCLAIMER: Deze pagina is nog in ontwerp en komt mogelijks niet helemaal overeen met de werkelijkheid. ---
 # Architecturaal diagram
 Om het project gestructureerd te houden volgt het project de volgende architectuur.
 
