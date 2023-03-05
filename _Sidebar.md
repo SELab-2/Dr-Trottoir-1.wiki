@@ -2,4 +2,5 @@
 - 🕸 [Architecture](https://github.com/SELab-2/Dr-Trottoir-1/wiki/Architectuur)
 - 💻 [Client](https://github.com/SELab-2/Dr-Trottoir-1/wiki/Client)
 - :pager: [Server](https://github.com/SELab-2/Dr-Trottoir-1/wiki/Server)
+  * [Databank](https://github.com/SELab-2/Dr-Trottoir-1/wiki/Databank)
 
