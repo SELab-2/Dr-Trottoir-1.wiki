@@ -20,6 +20,6 @@ Eenmaal de databank en zijn tabellen succesvol aangemaakt zijn kan men de effect
 TODO: beschrijving om databankdump in te laden in de db.
 
 # Datadump maken
-Men kan een backup maken van de databank in de vorm van een datadump. Deze kan gebruikt worden de databank later opnieuw te vullen, zoals [hierboven](https://github.com/SELab-2/Dr-Trottoir-1/wiki/Databank#vullen-tabellen) beschreven.
+Men kan een backup maken van de databank in de vorm van een datadump. Deze kan gebruikt worden de databank later om opnieuw te vullen, zoals [hierboven](https://github.com/SELab-2/Dr-Trottoir-1/wiki/Databank#vullen-tabellen) beschreven.
 
 TODO: beschrijving hoe men een databank dump maakt.
