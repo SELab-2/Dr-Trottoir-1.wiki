@@ -47,7 +47,7 @@ npm run lint
 Verdere documentatie over het gebruik van vite met npm kan men [hier](https://vitejs.dev/config/) vinden.
 
 # Code
-Alle code voor de client applicatie is terug te vinden in de `/web` map. De code die de pagina's en routing van de applicatie definieëren zijn beschikbaar in de `/web/src` map. De belangerijkste mappen hierin zijn.
+Alle code voor de client applicatie is terug te vinden in de `/web` map. De code die de pagina's en routing van de applicatie definiëren zijn beschikbaar in de `/web/src` map. De belangrijkste mappen hierin zijn.
 * `/components`: Bevat losse herbruikbare vue componenten.
 * `/views`: Bevat alle pagina's.
 * `/layouts`: Bevat algemene layouts die terugkomen in bijna elk scherm.
@@ -56,7 +56,7 @@ Alle code voor de client applicatie is terug te vinden in de `/web` map. De code
 ## Router
 Nieuwe pagina's kan men in `/web/src/router/index.ts` toevoegen. Hierbij moet men op 2 zaken letten.
 1. Als een pagina gebruik wilt maken van de algemene layout moet het als kind toegevoegd worden aan de `MainLayout`.
-2. Indien men de main layout gebruikt kan men de titel van de pagina kiezen door deze bij het `name` veld van de nieuwe route te plaatsen.
+2. Indien men de main layout gebruikt, kan men de titel van de pagina kiezen door deze bij het `name` veld van de nieuwe route te plaatsen.
 
 ```ts
 const routes = [
