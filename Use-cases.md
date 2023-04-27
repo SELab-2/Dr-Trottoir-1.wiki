@@ -21,22 +21,6 @@
 
 * **Alternatieve flow 1**: De student merkt iets op in en/of buiten de afvalruimte waarvan de superstudent en of syndicus op de hoogte van moet zijn. Hier kan de student een foto nemen en/of een opmerking schrijven en deze achterlaten in de ruimte hiervoor voorzien op de website.
 
-
-
-## Student beëindigt een ronde
-
-* **Korte beschrijving**: De student is klaar met zijn/haar ronde.
-
-* **Precondities**: De student moet ingelogd zijn op het platform en moet gestart zijn met een ronde die hij/zij aangewezen kreeg door een superstudent.
-
-* **Postcondities**: De student is klaar met de taken voor alle gebouwen en de ronde is beëindigd.
-
-* **Actoren**:  student.
-
-* **Gedetailleerde beschrijving van de stappen**: De student selecteert de ronde die hij/zij wilt beëindigen.
-
-
-
 ## Student beëindigt een ronde
 
 * **Korte beschrijving**: De student is klaar met zijn/haar ronde.
